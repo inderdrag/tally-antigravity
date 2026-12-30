@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-30T17:37:19.486Z",
+        "reason": "Pinned in approved Stitch design mockups (paired with IBM Plex Mono)"
+      }
+    ]
+  }
+}

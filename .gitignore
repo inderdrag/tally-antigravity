@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+src-tauri/target/
+
+# Local shortcuts, reports & temp files
+*.lnk
+*.pdf
+*.log
+*.tmp
+.env
+.env.*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
